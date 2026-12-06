@@ -40,4 +40,15 @@ After the first visit, the game can open offline from its Home Screen icon.
 - Starts with ₹20 demo credits; tap **Restart** after reaching ₹0. Credits have no cash value.
 - No payments, cash prizes or withdrawals.
 
-**Developed by Sunil Prajapati**
+## About
+
+Rupee Flip is built with HTML and JavaScript by **Sunil Prajapati**<br>
+M.E. Graduate | Python & Flask Developer <br>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow%20Me-blue?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/sunil-prajapati832)
+
+## Feedback and suggestions
+
+If you play Rupee Flip Game, please share your review, report anything confusing or broken, and suggest features you’d like to see. You can leave feedback through the [GitHub repository](https://github.com/sunilprajapati832/rupee-flip-game).
+
+⭐ If you find this project valuable, feel free to star the repository and connect!
+
