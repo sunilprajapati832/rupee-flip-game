@@ -18,6 +18,12 @@ After the first visit, the game can open offline from its Home Screen icon.
 
 ## Preview
 
+### Desktop — Dark mode / Light mode
+
+![rupee-flip-game desktop preview, light mode](Preview/Dark_Mode.jpeg)
+
+![rupee-flip-game desktop checklist and schedule](Preview/Light_Mode.jpeg)
+
 ### Mobile — Dark mode / Light mode
 
 <table>
