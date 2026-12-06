@@ -16,6 +16,17 @@ After the first visit, the game can open offline from its Home Screen icon.
 
 **ध्यान दें:** यह अभी असली ऑनलाइन अकाउंट या सुरक्षित लॉगिन नहीं है। प्रोफ़ाइल दूसरे फोन/ब्राउज़र पर नहीं जाएगी। गेम का ₹20 बैलेंस केवल डेमो क्रेडिट है; इसका कोई नकद मूल्य नहीं है। ऑनलाइन लॉगिन और सर्वर पर वॉलेट के लिए अलग backend और सुरक्षित account service चाहिए।
 
+## Preview
+
+### Mobile — Dark mode / Light mode
+
+<table>
+  <tr>
+    <td><img src="Preview/dark_mode.jpeg" alt="Daymark mobile preview 1" width="180"></td>
+    <td><img src="Preview/light_mode.jpeg" alt="Daymark mobile preview 2" width="180"></td>
+  </tr>
+</table>
+
 ## About the demo
 
 - Hindi interface with Indian coin images for ₹1, ₹2, ₹5, ₹10 and ₹20.
