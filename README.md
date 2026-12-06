@@ -28,8 +28,8 @@ After the first visit, the game can open offline from its Home Screen icon.
 
 <table>
   <tr>
-    <td><img src="Preview/dark_mode.jpeg" alt="Daymark mobile preview 1" width="180"></td>
-    <td><img src="Preview/light_mode.jpeg" alt="Daymark mobile preview 2" width="180"></td>
+    <td><img src="Preview/dark_mode.jpeg" alt="Daymark mobile preview 1" width="360"></td>
+    <td><img src="Preview/light_mode.jpeg" alt="Daymark mobile preview 2" width="360"></td>
   </tr>
 </table>
 
